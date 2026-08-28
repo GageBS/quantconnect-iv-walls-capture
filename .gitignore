@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.zip
+main.py
+capture_helpers.py
+cboe_crosscheck_probe.py
+tests/test_capture_helpers.py
+tests/test_main_contract.py
+tests/test_cboe_crosscheck_contract.py
+docs/
+model-gate.json
